@@ -1,0 +1,5 @@
+{
+  "name": "Kisan Saathi: Crop Disease Diagnosis",
+  "description": "An AI-powered tool for farmers to diagnose crop diseases by uploading an image of an affected plant. The app provides a potential diagnosis, treatment suggestions, and preventive measures to help farmers protect their crops.",
+  "requestFramePermissions": []
+}
